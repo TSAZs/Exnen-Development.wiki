@@ -31,7 +31,7 @@ color.red
 color.yellow
 color.magenta
 color.green
-color.reset
+color.Reset
 color.gray
 color.cyan
 color.white
