@@ -1,66 +1,80 @@
 ## Define 
 ```javascript
-define x = "";
-import y = "";
-var z = "";
-const i = "";
+var x: "string";
+let y: "string";
+const z: "string"; 
 ```
 
 ## Functions
 ```javascript
-function x(p) {
-   -#- Code
-}
+func x[] (
+   -- Code
+)
 ```
 
 ## Terminal
 ```javascript
-terminal.printOut("");
-terminal.printError("");
-terminal.jsTable({"":""});
-terminal.clearAll();
+-- simple log
+write["Hello World!"];
+input["fff"];
+clear[];
+-- terminal property
+$.table[]; -- js table
+$.print[]; -- print 
+$.clear[]; -- clear cmd
+$.prompt[]; -- input
+$.run[]; -- run a cmd command
+$.error[] -- tiny error
+-- cmd variables
+color.blue
+color.red
+color.yellow
+color.magenta
+color.green
+color.reset
+color.gray
+color.cyan
+color.white
 ```
 
 ## IF
 ```javascript
-import x = 13
-if (x == 13) {
-   terminal.printOut(true)
-}
-```
-
-## Catch errors
-```javascript
-<function>.toggleErrors()
+var x: 13
+if [x :: 13] (
+   write[x::13];
+)
 ```
 
 ## Cycles
 ```javascript
-when(x == y) {
-  -#- Code
-}
+while[x :: y] (
+  -- Code
+)
 
-for () {}
+for [] ()
 ```
 
 ## Import
 ```javascript
-import x from ("./path");
-import y unpackage ("./path");
-import c as ("./path");
+var modl: Import["modl"];
+-- for js modules
 ```
 
 ## Return Statement
 ```javascript
-if (x !== y) {
-   cancel
-}
+if [x !:: y] (
+   ret;
+)
 ```
 
 ## Convert
 ```javascript
-"string".convertString()
-int.convert("4")
+-- Int
+Int.Convert["3"]
+Int.Stringify[3]
+-- Json
+Json.Parse["{}"]
+Json.String.Convert[json]
 ```
 
 ## eval
@@ -71,7 +85,18 @@ run("NODEJS_SCRIPT")
 
 ## Stop scripts
 ```javascript
-if (x == y) {
-   script.stop();
-}
+exit[];
+```
+
+## Other functions
+```javascript
+GET_BRACKET["[]"] -- get brackets name
+fetch["https://url", (json: true/false) (auth: optional)]
+release.error[(code £ code, text £ "text", description £ "desc")]
+release.warn[(text £ "text", description £ "desc")]
+esc[] -- \n
+calc.math[calc] -- calculate a number (ex 1+1)
+calc.random[num] -- generate a number
+
+Json.String.__brackets__ -- returns "()"
 ```
