@@ -1,5 +1,5 @@
 ## Define 
-```lua
+```javascript
 var x: "string";
 let y: "string";
 const z: "string"; 
