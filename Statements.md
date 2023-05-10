@@ -13,7 +13,7 @@ func x[] (
 ```
 
 ## Terminal
-```javascript
+```lua
 -- simple log
 write["Hello World!"];
 input["fff"];
@@ -46,7 +46,7 @@ if [x :: 13] (
 ```
 
 ## Cycles
-```javascript
+```lua
 while[x :: y] (
   -- Code
 )
@@ -55,7 +55,7 @@ for [] ()
 ```
 
 ## Import
-```javascript
+```lua
 var modl: Import["modl"];
 -- for js modules
 ```
@@ -68,7 +68,7 @@ if [x !:: y] (
 ```
 
 ## Convert
-```javascript
+```lua
 -- Int
 Int.Convert["3"]
 Int.Stringify[3]
@@ -89,13 +89,13 @@ exit[];
 ```
 
 ## Tags
-```javascript
+```lua
 #codespace () --Exnen Base Code
 #apicloud () --Exnen Tsaz Api Maker
 ```
 
 ## Other functions
-```javascript
+```lua
 GET_BRACKET["[]"] -- get brackets name
 fetch["https://url", (json: true/false) (auth: optional)]
 release.error[(code £ code, text £ "text", description £ "desc")]
