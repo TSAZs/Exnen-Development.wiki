@@ -6,7 +6,7 @@ const z: "string";
 ```
 
 ## Functions
-```javascript
+```lua
 func x[] (
    -- Code
 )
