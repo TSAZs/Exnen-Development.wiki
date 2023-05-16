@@ -1,8 +1,8 @@
 ## Define 
 ```javascript
-var x: "string";
-let y: "string";
-const z: "string"; 
+var x: "hi";
+let y: "hi2";
+const z: "hi3"; 
 ```
 
 ## Functions
