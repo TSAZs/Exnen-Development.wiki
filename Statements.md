@@ -120,3 +120,9 @@ calc.random[num] -- generate a number
 Json.String.__brackets__ -- returns "()"
 encode["text", "base64"]
 ```
+
+```exn
+#codespace (
+   write["ciao!"] --example
+)
+```
