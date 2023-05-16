@@ -118,4 +118,5 @@ calc.math[calc] -- calculate a number (ex 1+1)
 calc.random[num] -- generate a number
 
 Json.String.__brackets__ -- returns "()"
+encode["text", "base64"]
 ```
