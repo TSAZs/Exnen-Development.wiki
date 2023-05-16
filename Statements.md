@@ -93,6 +93,19 @@ exit[];
 #codespace () --Exnen Base Code
 #apicloud () --Exnen Tsaz Api Maker
 ```
+## System
+```js
+system.shutdown[];
+system.reboot[];
+system.mkdir["dirName"];
+```
+
+## System functions
+```js
+system.shutdown[];
+system.reboot[];
+system.mkdir["dirName"];
+```
 
 ## Other functions
 ```lua
