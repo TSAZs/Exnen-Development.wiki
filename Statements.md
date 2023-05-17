@@ -10,6 +10,10 @@ const z: "hi3";
 func x[] (
    -- Code
 )
+
+async func x[] (
+   expect functiongood[]
+)
 ```
 
 ## Terminal
