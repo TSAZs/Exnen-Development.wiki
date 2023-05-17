@@ -12,7 +12,7 @@ func x[] (
 )
 
 async func x[] (
-   expect functiongood[]
+   expect functiongood[] -- await statement
 )
 ```
 
